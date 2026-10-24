@@ -1,1 +1,5 @@
-Welcome to the FM-DX-Webserver-Plugin-Spectrum-Graph wiki!
+## 📊 FM-DX Webserver Spectrum Graph Wiki
+
+🔧 [Installing Spectrum Graph](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph)  
+🔧 [How to configure Progressive Scan](Progressive-Scan)  
+🔧 [How to setup Si47XX](Si47XX)  
